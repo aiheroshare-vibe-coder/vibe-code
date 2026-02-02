@@ -77,6 +77,286 @@
       integrity="sha256-+uGLJmmTKOqBr+2E6KDYs/NRsHxSkONXFHUL0fy2O/4="
       crossorigin="anonymous"
     />
+
+    <!-- Custom Modern Styles -->
+    <style>
+      /* ===== Color Scheme: Dark Sidebar + Light Content ===== */
+      .app-sidebar {
+        background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%) !important;
+        border-right: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .sidebar-brand {
+        background: rgba(0, 0, 0, 0.15);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 1rem;
+      }
+
+      .brand-text {
+        color: #f1f5f9 !important;
+        font-weight: 600 !important;
+      }
+
+      /* Light content area */
+      .app-main {
+        background: #f8fafc;
+      }
+
+      .app-content-header {
+        background: #ffffff;
+        border-bottom: 1px solid #e2e8f0;
+        padding: 1.25rem 0;
+      }
+
+      /* Header styling */
+      .app-header {
+        background: #ffffff !important;
+        border-bottom: 1px solid #e2e8f0;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      }
+
+      /* ===== Metric Cards (Small Box) Improvements ===== */
+      .small-box {
+        border-radius: 16px !important;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: none;
+      }
+
+      .small-box .inner {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .small-box .inner h3 {
+        font-size: 2.25rem;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        margin-bottom: 0.25rem;
+      }
+
+      .small-box .inner p {
+        font-size: 0.95rem;
+        opacity: 0.9;
+        font-weight: 500;
+        margin-bottom: 0;
+      }
+
+      .small-box .small-box-icon {
+        opacity: 0.2;
+        transition: all 0.3s ease;
+      }
+
+      .small-box .small-box-footer {
+        padding: 0.75rem 1.25rem;
+        background: rgba(0, 0, 0, 0.1);
+        font-weight: 500;
+        font-size: 0.875rem;
+      }
+
+      /* Hover effects for metric cards */
+      .small-box:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+      }
+
+      .small-box:hover .small-box-icon {
+        opacity: 0.35;
+        transform: scale(1.1);
+      }
+
+      /* Modern gradient backgrounds for metric cards */
+      .small-box.text-bg-primary {
+        background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%) !important;
+      }
+
+      .small-box.text-bg-success {
+        background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%) !important;
+      }
+
+      .small-box.text-bg-warning {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+      }
+
+      .small-box.text-bg-danger {
+        background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+      }
+
+      /* ===== Regular Cards Improvements ===== */
+      .card {
+        border-radius: 12px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease;
+        overflow: hidden;
+      }
+
+      .card:hover {
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+      }
+
+      .card-header {
+        background: #ffffff;
+        border-bottom: 1px solid #e2e8f0;
+        padding: 1rem 1.25rem;
+        font-weight: 600;
+      }
+
+      .card-body {
+        padding: 1.25rem;
+      }
+
+      /* ===== Sidebar Menu Hover Effects ===== */
+      .sidebar-menu .nav-item > .nav-link {
+        border-radius: 8px;
+        margin: 2px 12px;
+        padding: 0.65rem 1rem;
+        transition: all 0.2s ease;
+        color: #94a3b8;
+      }
+
+      .sidebar-menu .nav-item > .nav-link:hover {
+        background: rgba(255, 255, 255, 0.08);
+        color: #f1f5f9;
+        padding-left: 1.25rem;
+      }
+
+      .sidebar-menu .nav-item > .nav-link.active {
+        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        color: #ffffff;
+        box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+      }
+
+      .sidebar-menu .nav-item > .nav-link .nav-icon {
+        transition: all 0.2s ease;
+      }
+
+      .sidebar-menu .nav-item > .nav-link:hover .nav-icon {
+        transform: scale(1.1);
+      }
+
+      /* Nav headers */
+      .nav-header {
+        color: #64748b !important;
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 1.25rem 1.5rem 0.5rem;
+      }
+
+      /* Submenu styling */
+      .nav-treeview {
+        background: rgba(0, 0, 0, 0.15);
+        border-radius: 8px;
+        margin: 4px 12px;
+        padding: 4px 0;
+      }
+
+      .nav-treeview .nav-link {
+        padding-left: 2rem !important;
+        font-size: 0.875rem;
+        color: #94a3b8 !important;
+      }
+
+      .nav-treeview .nav-link:hover {
+        color: #f1f5f9 !important;
+        background: rgba(255, 255, 255, 0.05);
+      }
+
+      .nav-treeview .nav-link.active {
+        color: #3b82f6 !important;
+        background: transparent;
+        box-shadow: none;
+      }
+
+      /* ===== Footer Styling ===== */
+      .app-footer {
+        background: #ffffff;
+        border-top: 1px solid #e2e8f0;
+        color: #64748b;
+      }
+
+      /* ===== Dropdown Menus ===== */
+      .dropdown-menu {
+        border-radius: 12px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        padding: 0.5rem;
+      }
+
+      .dropdown-item {
+        border-radius: 8px;
+        padding: 0.5rem 1rem;
+        transition: all 0.2s ease;
+      }
+
+      .dropdown-item:hover {
+        background: #f1f5f9;
+      }
+
+      /* ===== Buttons Enhancement ===== */
+      .btn-primary {
+        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        border: none;
+        box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+        transition: all 0.2s ease;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(59, 130, 246, 0.4);
+      }
+
+      /* ===== Form Inputs ===== */
+      .form-control {
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+        padding: 0.625rem 1rem;
+        transition: all 0.2s ease;
+      }
+
+      .form-control:focus {
+        border-color: #3b82f6;
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+      }
+
+      /* ===== Direct Chat Styling ===== */
+      .direct-chat-text {
+        border-radius: 12px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+      }
+
+      /* ===== Scrollbar Styling ===== */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 3px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+
+      /* ===== Responsive Adjustments ===== */
+      @media (max-width: 768px) {
+        .small-box .inner h3 {
+          font-size: 1.75rem;
+        }
+
+        .small-box .inner {
+          padding: 1.25rem 1rem;
+        }
+      }
+    </style>
   </head>
   <!--end::Head-->
   <!--begin::Body-->
