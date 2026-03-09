@@ -44,6 +44,10 @@ prices. Visit <https://adminlte.io/premium> for more information.
 **AdminLTE** has been carefully coded with clear comments in all of its JS, SCSS and HTML files.
 SCSS has been used to increase code customizability.
 
+## Requirements
+
+Node.js 18 LTS or newer (recommended: 22 LTS).
+
 ## Quick start
 
 ### Development
@@ -51,7 +55,8 @@ SCSS has been used to increase code customizability.
 To start developing with AdminLTE:
 
 1. **Install dependencies:** `npm install`
-2. **Start development server:** `npm start` *(opens browser at http://localhost:3000)*
+2. **Start development server:** `npm start` *(opens browser at http://localhost:3000)*  
+   On first run, the initial build may take 10–30 seconds.
 3. **Start coding!** Files auto-compile and refresh on changes
 
 ### Production Build
@@ -148,11 +153,11 @@ Support AdminLTE development by becoming a sponsor or donor.
 - Highly welcome.
 - For your extra reference check [AdminLTE v4 Contribution Guide](https://github.com/ColorlibHQ/AdminLTE#contributing)
 - First thing first, you should have bit knowledge about NodeJS.
-- Github Knowledge.
+- GitHub knowledge.
 - Install NodeJS LTS version.
 - Clone this Repository to your machine and change to `master` branch.
 - Go to Cloned Folder.
-- In cli/bash run `npm install` it will install dependency from `package.json`.
+- In the terminal (or CLI) run `npm install` to install dependencies from `package.json`.
 - After installation completes, run `npm start`
 - Cool, Send your changes in PR to `master` branch.
 
