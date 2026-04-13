@@ -18,10 +18,10 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
         </a>
       </li>
       <li class="nav-item d-none d-md-block">
-        <a href="#" class="nav-link">Home</a>
+        <a href={deploymentPath + "index.html"} class="nav-link">Home</a>
       </li>
       <li class="nav-item d-none d-md-block">
-        <a href="#" class="nav-link">Contact</a>
+        <a href="javascript:void(0)" class="nav-link">Contact</a>
       </li>
     </ul>
     <!--end::Start Navbar Links-->
@@ -43,7 +43,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
           <span class="navbar-badge badge text-bg-danger">3</span>
         </a>
         <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end">
-          <a href="#" class="dropdown-item">
+          <a href="javascript:void(0)" class="dropdown-item">
             <!--begin::Message-->
             <div class="d-flex">
               <div class="flex-shrink-0">
@@ -69,7 +69,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
             <!--end::Message-->
           </a>
           <div class="dropdown-divider"></div>
-          <a href="#" class="dropdown-item">
+          <a href="javascript:void(0)" class="dropdown-item">
             <!--begin::Message-->
             <div class="d-flex">
               <div class="flex-shrink-0">
@@ -95,7 +95,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
             <!--end::Message-->
           </a>
           <div class="dropdown-divider"></div>
-          <a href="#" class="dropdown-item">
+          <a href="javascript:void(0)" class="dropdown-item">
             <!--begin::Message-->
             <div class="d-flex">
               <div class="flex-shrink-0">
@@ -121,7 +121,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
             <!--end::Message-->
           </a>
           <div class="dropdown-divider"></div>
-          <a href="#" class="dropdown-item dropdown-footer">See All Messages</a>
+          <a href="javascript:void(0)" class="dropdown-item dropdown-footer">See All Messages</a>
         </div>
       </li>
       <!--end::Messages Dropdown Menu-->
@@ -135,22 +135,22 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
         <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end">
           <span class="dropdown-item dropdown-header">15 Notifications</span>
           <div class="dropdown-divider"></div>
-          <a href="#" class="dropdown-item">
+          <a href="javascript:void(0)" class="dropdown-item">
             <i class="bi bi-envelope me-2"></i> 4 new messages
             <span class="float-end text-secondary fs-7">3 mins</span>
           </a>
           <div class="dropdown-divider"></div>
-          <a href="#" class="dropdown-item">
+          <a href="javascript:void(0)" class="dropdown-item">
             <i class="bi bi-people-fill me-2"></i> 8 friend requests
             <span class="float-end text-secondary fs-7">12 hours</span>
           </a>
           <div class="dropdown-divider"></div>
-          <a href="#" class="dropdown-item">
+          <a href="javascript:void(0)" class="dropdown-item">
             <i class="bi bi-file-earmark-fill me-2"></i> 3 new reports
             <span class="float-end text-secondary fs-7">2 days</span>
           </a>
           <div class="dropdown-divider"></div>
-          <a href="#" class="dropdown-item dropdown-footer">
+          <a href="javascript:void(0)" class="dropdown-item dropdown-footer">
             See All Notifications
           </a>
         </div>
@@ -195,13 +195,13 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
             <!--begin::Row-->
             <div class="row">
               <div class="col-4 text-center">
-                <a href="#">Followers</a>
+                <a href="javascript:void(0)">Followers</a>
               </div>
               <div class="col-4 text-center">
-                <a href="#">Sales</a>
+                <a href="javascript:void(0)">Sales</a>
               </div>
               <div class="col-4 text-center">
-                <a href="#">Friends</a>
+                <a href="javascript:void(0)">Friends</a>
               </div>
             </div>
             <!--end::Row-->
@@ -209,8 +209,8 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
           <!--end::Menu Body-->
           <!--begin::Menu Footer-->
           <li class="user-footer">
-            <a href="#" class="btn btn-outline-secondary">Profile</a>
-            <a href="#" class="btn btn-outline-danger float-end">Sign out</a>
+            <a href={deploymentPath + "examples/login.html"} class="btn btn-outline-secondary">Profile</a>
+            <a href={deploymentPath + "examples/login.html"} class="btn btn-outline-danger float-end">Sign out</a>
           </li>
           <!--end::Menu Footer-->
         </ul>
