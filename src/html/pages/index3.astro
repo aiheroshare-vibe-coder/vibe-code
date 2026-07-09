@@ -18,7 +18,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
 ---
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
   <!--begin::Head-->
   <head>
     <Head title={title} path={path} />
@@ -46,13 +46,13 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
             <!--begin::Row-->
             <div class="row">
               <div class="col-sm-6">
-                <h3 class="mb-0">Dashboard v3</h3>
+                <h3 class="mb-0">Панель управления v3</h3>
               </div>
               <div class="col-sm-6">
                 <ol class="breadcrumb float-sm-end">
-                  <li class="breadcrumb-item"><a href="#">Home</a></li>
+                  <li class="breadcrumb-item"><a href="#">Главная</a></li>
                   <li class="breadcrumb-item active" aria-current="page">
-                    Dashboard v3
+                    Панель управления v3
                   </li>
                 </ol>
               </div>
@@ -70,21 +70,21 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                 <div class="card mb-4">
                   <div class="card-header border-0">
                     <div class="d-flex justify-content-between">
-                      <h3 class="card-title">Online Store Visitors</h3>
-                      <a href="javascript:void(0);" class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">View Report</a>
+                      <h3 class="card-title">Посетители интернет-магазина</h3>
+                      <a href="javascript:void(0);" class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Просмотр отчёта</a>
                     </div>
                   </div>
                   <div class="card-body">
                     <div class="d-flex">
                       <p class="d-flex flex-column">
                         <span class="fw-bold fs-5">820</span>
-                        <span>Visitors Over Time</span>
+                        <span>Посетители за период</span>
                       </p>
                       <p class="ms-auto d-flex flex-column text-end">
                         <span class="text-success">
                           <i class="bi bi-arrow-up"></i> 12.5%
                         </span>
-                        <span class="text-secondary">Since last week</span>
+                        <span class="text-secondary">С прошлой недели</span>
                       </p>
                     </div>
                     <!-- /.d-flex -->
@@ -95,11 +95,11 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
 
                     <div class="d-flex flex-row justify-content-end">
                       <span class="me-2">
-                        <i class="bi bi-square-fill text-primary"></i> This Week
+                        <i class="bi bi-square-fill text-primary"></i> Эта неделя
                       </span>
 
                       <span>
-                        <i class="bi bi-square-fill text-secondary"></i> Last Week
+                        <i class="bi bi-square-fill text-secondary"></i> Прошлая неделя
                       </span>
                     </div>
                   </div>
@@ -108,7 +108,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
 
                 <div class="card mb-4">
                   <div class="card-header border-0">
-                    <h3 class="card-title">Products</h3>
+                    <h3 class="card-title">Товары</h3>
                     <div class="card-tools">
                       <a href="#" class="btn btn-tool btn-sm">
                         <i class="bi bi-download"></i>
@@ -122,10 +122,10 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                     <table class="table table-striped align-middle">
                       <thead>
                         <tr>
-                          <th>Product</th>
-                          <th>Price</th>
-                          <th>Sales</th>
-                          <th>More</th>
+                          <th>Товар</th>
+                          <th>Цена</th>
+                          <th>Продажи</th>
+                          <th>Подробнее</th>
                         </tr>
                       </thead>
                       <tbody>
@@ -136,7 +136,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                               alt="Product 1"
                               class="rounded-circle img-size-32 me-2"
                             />
-                            Some Product
+                            Некий товар
                           </td>
                           <td>$13 USD</td>
                           <td>
@@ -144,7 +144,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                               <i class="bi bi-arrow-up"></i>
                               12%
                             </small>
-                            12,000 Sold
+                            Продано 12 000
                           </td>
                           <td>
                             <a href="#" class="text-secondary">
@@ -159,7 +159,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                               alt="Product 1"
                               class="rounded-circle img-size-32 me-2"
                             />
-                            Another Product
+                            Другой товар
                           </td>
                           <td>$29 USD</td>
                           <td>
@@ -167,7 +167,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                               <i class="bi bi-arrow-down"></i>
                               0.5%
                             </small>
-                            123,234 Sold
+                            Продано 123 234
                           </td>
                           <td>
                             <a href="#" class="text-secondary">
@@ -182,7 +182,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                               alt="Product 1"
                               class="rounded-circle img-size-32 me-2"
                             />
-                            Amazing Product
+                            Замечательный товар
                           </td>
                           <td>$1,230 USD</td>
                           <td>
@@ -190,7 +190,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                               <i class="bi bi-arrow-down"></i>
                               3%
                             </small>
-                            198 Sold
+                            Продано 198
                           </td>
                           <td>
                             <a href="#" class="text-secondary">
@@ -205,8 +205,8 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                               alt="Product 1"
                               class="rounded-circle img-size-32 me-2"
                             />
-                            Perfect Item
-                            <span class="badge text-bg-danger">NEW</span>
+                            Отличный товар
+                            <span class="badge text-bg-danger">НОВИНКА</span>
                           </td>
                           <td>$199 USD</td>
                           <td>
@@ -214,7 +214,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                               <i class="bi bi-arrow-up"></i>
                               63%
                             </small>
-                            87 Sold
+                            Продано 87
                           </td>
                           <td>
                             <a href="#" class="text-secondary">
@@ -233,21 +233,21 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                 <div class="card mb-4">
                   <div class="card-header border-0">
                     <div class="d-flex justify-content-between">
-                      <h3 class="card-title">Sales</h3>
-                      <a href="javascript:void(0);" class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">View Report</a>
+                      <h3 class="card-title">Продажи</h3>
+                      <a href="javascript:void(0);" class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Просмотр отчёта</a>
                     </div>
                   </div>
                   <div class="card-body">
                     <div class="d-flex">
                       <p class="d-flex flex-column">
                         <span class="fw-bold fs-5">$18,230.00</span>
-                        <span>Sales Over Time</span>
+                        <span>Продажи за период</span>
                       </p>
                       <p class="ms-auto d-flex flex-column text-end">
                         <span class="text-success">
                           <i class="bi bi-arrow-up"></i> 33.1%
                         </span>
-                        <span class="text-secondary">Since Past Year</span>
+                        <span class="text-secondary">С прошлого года</span>
                       </p>
                     </div>
                     <!-- /.d-flex -->
@@ -258,11 +258,11 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
 
                     <div class="d-flex flex-row justify-content-end">
                       <span class="me-2">
-                        <i class="bi bi-square-fill text-primary"></i> This year
+                        <i class="bi bi-square-fill text-primary"></i> Этот год
                       </span>
 
                       <span>
-                        <i class="bi bi-square-fill text-secondary"></i> Last year
+                        <i class="bi bi-square-fill text-secondary"></i> Прошлый год
                       </span>
                     </div>
                   </div>
@@ -271,7 +271,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
 
                 <div class="card">
                   <div class="card-header border-0">
-                    <h3 class="card-title">Online Store Overview</h3>
+                    <h3 class="card-title">Обзор интернет-магазина</h3>
                     <div class="card-tools">
                       <a href="#" class="btn btn-sm btn-tool">
                         <i class="bi bi-download"></i>
@@ -306,7 +306,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                         <span class="fw-bold">
                           <i class="bi bi-graph-up-arrow text-success"></i> 12%
                         </span>
-                        <span class="text-secondary">CONVERSION RATE</span>
+                        <span class="text-secondary">КОНВЕРСИЯ</span>
                       </p>
                     </div>
                     <!-- /.d-flex -->
@@ -334,7 +334,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                         <span class="fw-bold">
                           <i class="bi bi-graph-up-arrow text-info"></i> 0.8%
                         </span>
-                        <span class="text-secondary">SALES RATE</span>
+                        <span class="text-secondary">УРОВЕНЬ ПРОДАЖ</span>
                       </p>
                     </div>
                     <!-- /.d-flex -->
@@ -363,7 +363,7 @@ const deploymentPath = depth === 0 ? './' : '../'.repeat(depth);
                           <i class="bi bi-graph-down-arrow text-danger"></i>
                           1%
                         </span>
-                        <span class="text-secondary">REGISTRATION RATE</span>
+                        <span class="text-secondary">УРОВЕНЬ РЕГИСТРАЦИЙ</span>
                       </p>
                     </div>
                     <!-- /.d-flex -->
